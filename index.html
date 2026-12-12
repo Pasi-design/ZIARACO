@@ -248,12 +248,15 @@ footer{padding:55px 7.2% 25px;background:var(--choc);color:#f8f3eb}.footer-top{d
   .products-section .product-image{height:clamp(340px,31vw,430px)}
 }
 
+
+.contact-section{background:var(--beige);padding:76px 7%;text-align:center;scroll-margin-top:90px}.contact-section h2{font:500 clamp(32px,5vw,48px) var(--serif);margin:10px 0 14px;color:var(--choc)}.contact-section .contact-copy{font-size:14px;line-height:1.8;color:#6f6258;max-width:510px;margin:0 auto 28px}.contact-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}.contact-action{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-width:180px;padding:15px 24px;border:1px solid var(--choc);font-size:11px;letter-spacing:.12em;text-transform:uppercase;transition:background .2s,color .2s,transform .2s}.contact-action svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.contact-action.call{color:var(--choc)}.contact-action.chat{background:var(--choc);color:#fff}.contact-action:hover{transform:translateY(-2px)}.contact-action.call:hover{background:var(--choc);color:white}.contact-action.chat:hover{background:#59463b}.footer-newsletter{border-top:1px solid rgba(255,255,255,.16);padding:28px 0 32px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.footer-newsletter h2{font:500 27px var(--serif);margin:0 0 8px;color:#f8f3eb}.footer-newsletter p{font-size:11px;line-height:1.7;color:#c8b9aa;margin:0}.footer-newsletter .newsletter-form{width:100%;max-width:none;margin:0;border-color:#c8b9aa}.footer-newsletter input{color:#fff;min-width:0;font-size:13px}.footer-newsletter input::placeholder{color:#c8b9aa}.footer-newsletter button{color:#f8f3eb;white-space:nowrap;padding:0 8px}.contact-action:focus-visible,.footer-newsletter input:focus-visible,.footer-newsletter button:focus-visible{outline:2px solid #b87c75;outline-offset:4px}@media(max-width:650px){.contact-section{padding:52px 7%}.contact-actions{gap:10px}.contact-action{width:100%;max-width:300px}.footer-newsletter{grid-template-columns:1fr;gap:14px}}
+
 </style>
 </head>
 <body>
 <div class="announcement">A little something lovely <span>✦</span> New season, new stories</div>
 <header class="site-header">
-  <a href="#" class="brand" aria-label="ZIARACO home"><span class="brand-mark"></span>ZIARACO</a>
+  <a href="#" class="brand" aria-label="ZIARACO home">ZIARACO</a>
   <nav class="nav" id="nav"><a href="#home">Home</a><a href="#collections">Collections</a><a href="shop.html">Shop</a><a href="#story">Our story</a><a href="#contact">Contact</a></nav>
   <div class="header-actions">
     <a class="header-shop-cta" href="shop.html" aria-label="Shop Now"><span>Shop Now</span><i aria-hidden="true">↗</i></a>
@@ -306,23 +309,25 @@ footer{padding:55px 7.2% 25px;background:var(--choc);color:#f8f3eb}.footer-top{d
     <div class="story-copy reveal delay-1"><p class="section-kicker">A little hello from us</p><h2 class="section-title">Your style.<br><em>Your story.</em></h2><p>ZIARACO is a new little fashion destination with one simple thought: getting dressed should feel good. We’re starting with the pieces we love most — feminine frocks, playful mini dresses and easy-to-style skirts.</p><p>Every piece is chosen to bring a little joy to your wardrobe. We can’t wait to be part of your story.</p><div class="story-signature">With love, ZIARACO ♡</div></div>
   </div>
 </section>
-<section class="newsletter">
-  <p class="section-kicker">Stay in the loop</p><h2>A little note from us.</h2><p>New drops, lovely finds and first looks — straight to your inbox.</p>
-  <form class="newsletter-form" id="newsletterForm"><input type="email" placeholder="Your email address" aria-label="Your email address" required><button type="submit">Join us ↗</button></form>
-</section>
+
 </main>
 <section class="product-view" id="productView">
   <a class="back-link" href="#shop">← Back to the collection</a>
   <div class="product-detail" id="productDetail"></div>
 </section>
 <section class="related" id="related" style="display:none"><div class="section-head"><div><p class="section-kicker">More to love</p><h2 class="section-title">You may also <em>like.</em></h2></div><a href="#shop" class="text-link">View collection ↗</a></div><div class="product-grid" id="relatedGrid"></div></section>
-<footer id="contact">
+<section class="contact-section" id="contact" aria-labelledby="contactTitle">
+  <p class="section-kicker">Contact us</p><h2 id="contactTitle">We’d love to hear from you.</h2><p class="contact-copy">Need help finding your perfect piece, choosing a size or placing an order? We’re just a call or a message away.</p>
+  <div class="contact-actions"><a class="contact-action call" id="contactCall" href="tel:+94770000000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A18 18 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 2l-1.3 1.3a14 14 0 0 0 6.3 6.3l1.3-1.3a2 2 0 0 1 2-.6l3 .5a2 2 0 0 1 1.7 2Z"/></svg>Call Us</a><a class="contact-action chat" id="contactChat" href="https://wa.me/94770000000" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 11.8a8.2 8.2 0 0 1-12.1 7.1L4 20l1.1-4A8.2 8.2 0 1 1 20.2 11.8Z"/><path d="M8 8c0 4 4 8 8 8l1-2-3-1-1 1-3-3 1-1-1-3Z"/></svg>WhatsApp Us</a></div>
+</section>
+<footer>
   <div class="footer-top">
     <div><div class="footer-brand">ZIARACO</div><p class="footer-note">Feminine pieces, thoughtful details and a little everyday magic. Find something that feels like you.</p></div>
     <div class="footer-col"><h4>Explore</h4><a href="#shop">Shop all</a><a href="#collections">Frocks</a><a href="#collections">Mini frocks</a><a href="#collections">Mini skirts</a></div>
     <div class="footer-col"><h4>Need a hand?</h4><a href="#" id="footerWhatsApp">WhatsApp us</a><a href="mailto:hello@ziaraco.com">Email us</a><a href="#story">Our story</a></div>
     <div class="footer-col"><h4>Follow along</h4><a href="#" target="_blank" rel="noopener">Instagram ↗</a><a href="#" target="_blank" rel="noopener">Facebook ↗</a><a href="#home">Back to top ↑</a></div>
   </div>
+<section class="footer-newsletter" aria-label="Newsletter"><div><h2>A little note from us.</h2><p>New drops, lovely finds and first looks — straight to your inbox.</p></div><form class="newsletter-form" id="newsletterForm"><input type="email" placeholder="Your email address" aria-label="Your email address" required><button type="submit">Join us ↗</button></form></section>
   <div class="footer-bottom"><span>© <span id="year"></span> ZIARACO. Made with love.</span><span>Wear your own story ♡</span></div>
 </footer>
 <a class="whatsapp-float" id="floatWhatsApp" href="#" target="_blank" rel="noopener" aria-label="Chat with ZIARACO on WhatsApp"><svg viewBox="0 0 24 24"><path d="M20.2 11.8a8.2 8.2 0 0 1-12.1 7.1L4 20l1.1-4A8.2 8.2 0 1 1 20.2 11.8Z"/><path d="M8.5 8.3c.3-.7.6-.7.9-.7h.5c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.2.2-.2.4-.1.6.5.9 1.2 1.6 2.1 2 .2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .3-.2 1.1-.8 1.5-.5.4-1.2.6-2 .4-1-.2-2.2-.8-3.3-1.8-1.1-1-1.9-2.2-2.2-3.2-.3-.9-.1-1.7.3-2.4Z"/></svg></a>
@@ -345,7 +350,7 @@ renderGrid("productGrid");window.addEventListener("hashchange",route);route();
 let slide=0;const slides=[...document.querySelectorAll(".hero-slide")];function setSlide(n){slide=(n+slides.length)%slides.length;slides.forEach((s,i)=>s.classList.toggle("active",i===slide));document.getElementById("slideNum").textContent=String(slide+1).padStart(2,"0")}const nextButton=document.getElementById("nextSlide");const prevButton=document.getElementById("prevSlide");nextButton.addEventListener("click",()=>setSlide(slide+1));prevButton.addEventListener("click",()=>setSlide(slide-1));const sliderTimer=window.setInterval(()=>setSlide(slide+1),6000);
 function observeReveals(){const els=document.querySelectorAll(".reveal:not(.visible)");if(!("IntersectionObserver"in window)){els.forEach(e=>e.classList.add("visible"));return}const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}}),{threshold:.12});els.forEach(e=>io.observe(e))}
 observeReveals();document.getElementById("menuBtn").onclick=()=>document.getElementById("nav").classList.toggle("open");document.querySelectorAll(".nav a").forEach(a=>a.addEventListener("click",()=>document.getElementById("nav").classList.remove("open")));
-const generalMessage="Hello ZIARACO! I'd love to know more about your collection.";document.getElementById("floatWhatsApp").href=waLink(generalMessage);document.getElementById("footerWhatsApp").href=waLink(generalMessage);document.getElementById("footerWhatsApp").target="_blank";document.getElementById("year").textContent=new Date().getFullYear();
+const generalMessage="Hello ZIARACO! I'd love to know more about your collection.";document.getElementById("contactCall").href="tel:+"+WHATSAPP_NUMBER;document.getElementById("contactChat").href=waLink(generalMessage);document.getElementById("floatWhatsApp").href=waLink(generalMessage);document.getElementById("footerWhatsApp").href=waLink(generalMessage);document.getElementById("footerWhatsApp").target="_blank";document.getElementById("year").textContent=new Date().getFullYear();
 document.getElementById("newsletterForm").addEventListener("submit",e=>{e.preventDefault();const email=e.target.querySelector("input").value;const msg=document.getElementById("toast");msg.textContent="Thank you! Newsletter sign-up is a demo for now.";msg.classList.add("show");setTimeout(()=>msg.classList.remove("show"),3200);e.target.reset()});
 </script>
 </body>
