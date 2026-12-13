@@ -1,0 +1,16 @@
+ZIARACO V15.1 SEO — DEPLOYMENT
+1. Back up your current GitHub repository and catalogue.js. This package uses the catalogue supplied in your uploaded ZIP. Preserve any newer local catalogue and contact-config.js.
+2. Upload the contents of the WEBSITE ZIP to the existing GitHub repository root. Do not upload admin.html. Remove any previously published admin.html and fitting-room.html from the repository.
+3. In Vercel project Settings > Build and Deployment, use Framework Preset Other, root directory containing build.mjs, Build Command node build.mjs and Output Directory dist. No install dependencies are needed. vercel.json supplies the build settings. Redeploy production.
+4. Check /, /shop.html, /products/tiered-cotton-mini-dress, /collections/mini-dresses, /sitemap.xml and /robots.txt. Check product gallery, sizes, stock, WhatsApp and mobile navigation. Verify /admin.html is not public.
+5. Extract PRIVATE ADMIN ZIP locally, replacing admin.html only if you have a newer catalogue. Edit product SEO fields (blank = automatic). Keep published slugs stable; changing one changes its URL. Export catalogue.js and replace it in GitHub and your local admin folder. Vercel rebuilds pages, sitemap, stock and prices on every commit.
+6. Google Search Console: add URL-prefix property https://ziaraco.uxerblend.com/, verify ownership using Google's supplied HTML file or meta tag (if using HTML file, add a copy step in build.mjs), then submit https://ziaraco.uxerblend.com/sitemap.xml. Inspect key URLs and request indexing. No verification token has been invented.
+7. Long dresses, best sellers and sale collection pages are generated only when matching visible products exist. Add these via admin as needed. No paid SEO service is required. No ranking guarantee.
+8. Uploaded contact-config.js contains placeholder numbers; keep your real configured file. Newsletter and social placeholder links are unchanged.
+
+V15.2 branding: supplied ZIARACO logo used for favicon and organization logo. Existing navigation wordmark and social sharing photo retained. Keep your latest catalogue.js and contact-config.js.
+
+V16 BASIC SECURITY
+Website: only vercel.json changed. Enforced HSTS (host only, no preload), nosniff, frame denial, referrer and permissions policies, and limited CSP (object, base, framing, forms). Broader CSP is report-only for compatibility; inspect browser developer console before enforcement. No reporting endpoint is configured. Existing inline scripts/styles remain unchanged.
+Admin: existing files unchanged. Keep offline, use OS password and disk encryption, import only trusted catalogues, and retain backups. Never publish admin.html. Catalogue.js is executable and public stock/prices are not confidential. Verify orders against your own catalogue before accepting payment. Enable MFA/passkeys on GitHub, Vercel and Cloudflare.
+Deploy: if already on V15.2, replace only vercel.json in GitHub. Preserve real contact-config.js and latest catalogue.js. Test live headers with curl -I https://ziaraco.uxerblend.com/ and repeat for a product URL. Test mobile navigation, gallery, size chart, newsletter and WhatsApp. If Cloudflare is proxied, check headers at the public hostname. No DNS or account settings changed.
