@@ -1,9 +1,9 @@
 // ZIARACO CONTACT SETTINGS — edit the three numbers below.
 // International format: digits only, no +, spaces or leading local zero.
 const CONTACT_CONFIG = Object.freeze({
-  ORDER_WHATSAPP: "94770000000", // Product orders
-  CHAT_WHATSAPP:  "94770000000", // Floating chat, footer and Contact Us
-  CALL_NUMBER:    "94770000000"  // Call Us button
+  ORDER_WHATSAPP: "94763406574", // Product orders
+  CHAT_WHATSAPP:  "94763406574", // Floating chat, footer and Contact Us
+  CALL_NUMBER:    "94763406574"  // Call Us button
 });
 function waLink(message, number = CONTACT_CONFIG.CHAT_WHATSAPP) {
   return "https://wa.me/" + number + "?text=" + encodeURIComponent(message);
